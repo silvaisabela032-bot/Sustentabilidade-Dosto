@@ -1,0 +1,35 @@
+/**
+ * Lógica do Menu Hamburguer Responsivo
+ * Mantém o código limpo, modular e garante atributos de acessibilidade (ARIA).
+ */
+
+// Inicialização de variáveis com nomes claros e escopo correto
+const botaoMenu = document.getElementById('botaoMenu');
+const menuNavegacao = document.getElementById('menuNavegacao');
+
+function alternarMenu() {
+    // Verifica se o menu expandido é igual a 'true'
+    const menuEstaAberto = botaoMenu.getAttribute('aria-expanded') === 'true';
+    
+    // Altera o estado do atributo ARIA (Acessibilidade para leitores de tela)
+    botaoMenu.setAttribute('aria-expanded', !menuEstaAberto);
+    
+    // Atualiza o texto alternativo caso necessário para o leitor
+    botaoMenu.setAttribute('aria-label', menuEstaAberto ? 'Abrir menu de navegação' : 'Fechar menu de navegação');
+    
+    // Altera a classe CSS para exibir/ocultar no mobile
+    menuNavegacao.classList.toggle('navegacao--ativa');
+}
+
+// Ouvinte de evento funcional e limpo
+botaoMenu.addEventListener('click', alternarMenu);
+
+// Fecha o menu automaticamente se o usuário clicar em um link dele
+const linksNavegacao = document.querySelectorAll('.navegacao__link');
+linksNavegacao.forEach(link => {
+    link.addEventListener('click', () => {
+        if (menuNavegacao.classList.contains('navegacao--ativa')) {
+            alternarMenu();
+        }
+    });
+});

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Nome | Desenvolvedor Front-End</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <a href="#conteudo-principal" class="link-acessibilidade">Pular para o conteúdo principal</a>
+
+    <header class="cabecalho">
+        <div class="container cabecalho__container">
+            <span class="cabecalho__logo">&lt;SeuNome /&gt;</span>
+            
+            <button class="menu-botao" id="botaoMenu" aria-label="Abrir menu de navegação" aria-expanded="false">
+                <span class="menu-botao__linha"></span>
+            </button>
+
+            <nav class="navegacao" id="menuNavegacao">
+                <ul class="navegacao__lista">
+                    <li><a href="#sobre" class="navegacao__link">Sobre</a></li>
+                    <li><a href="#projetos" class="navegacao__link">Projetos</a></li>
+                    <li><a href="#contato" class="navegacao__link">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section class="hero" id="sobre">
+            <div class="container hero__container">
+                <div class="hero__conteudo">
+                    <h1 class="hero__titulo">Olá, eu sou o <span>Seu Nome</span>.</h1>
+                    <p class="hero__texto">Desenvolvedor Front-End focado em criar experiências digitais acessíveis, limpas e de alto desempenho.</p>
+                    <a href="#projetos" class="botao-primario">Ver Meus Projetos</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="projetos" id="projetos">
+            <div class="container">
+                <h2 class="secao-titulo">Projetos em Destaque</h2>
+                <div class="projetos__grid">
+                    
+                    <article class="card-projeto">
+                        <div class="card-projeto__imagem-container">
+                            <img src="https://picsum.photos/400/250" alt="Captura de tela do site de e-commerce exibindo a página de produtos com design responsivo." class="card-projeto__imagem">
+                        </div>
+                        <div class="card-projeto__conteudo">
+                            <h3 class="card-projeto__titulo">E-Commerce Tech</h3>
+                            <p class="card-projeto__texto">Um e-commerce completo com carrinho funcional e validações de formulário modernas.</p>
+                            <ul class="card-projeto__tags">
+                                <li>HTML Semântico</li>
+                                <li>CSS Grid</li>
+                                <li>JavaScript</li>
+                            </ul>
+                            <a href="#" class="card-projeto__link" target="_blank" rel="noopener noreferrer">Visualizar Projeto</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape__container">
+            <p>&copy; 2026 Seu Nome. Desenvolvido com ética e foco em acessibilidade.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
